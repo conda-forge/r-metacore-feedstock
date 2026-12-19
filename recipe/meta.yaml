@@ -3,7 +3,7 @@
 
 package:
   name: r-metacore
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8cf02835fcd805cf6fc4d721debd785b17ac80399e52e79ee98a0f744ec196e6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
